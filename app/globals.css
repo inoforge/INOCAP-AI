@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --bg:#f7f9fc; --surface:#fff; --ink:#0b1b3a; --muted:#5b6b88; --line:#e3e9f3; }
+@media (prefers-color-scheme: dark) { :root { --bg:#070f22; --surface:#0d1a36; --ink:#e8eefc; --muted:#9db0d3; --line:#1c2c52; } }
+body { background:var(--bg); color:var(--ink); }
