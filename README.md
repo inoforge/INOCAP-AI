@@ -1,6 +1,8 @@
-# INOCAP AI
+# INOCAP-AI
 
-Public request portal (`/`) + protected admin dashboard (`/admin`). Next.js 14, TypeScript, Tailwind, libSQL/SQLite, zod.
+AI-powered personal productivity platform for learning, career development, job assistance, student planning, and intelligent everyday support.
+
+This project currently provides a public request portal (`/`) and protected admin dashboard (`/admin`). Built with Next.js 14, TypeScript, Tailwind, libSQL/SQLite, and zod.
 
 ## Run locally
 ```bash
